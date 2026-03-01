@@ -1,0 +1,74 @@
+
+> revolut-clone@1.0.0 build
+> next build
+
+  ▲ Next.js 14.2.33
+  - Environments: .env
+
+   Creating an optimized production build ...
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/43) ...
+   Generating static pages (10/43) 
+   Generating static pages (21/43) 
+   Generating static pages (32/43) 
+ ✓ Generating static pages (43/43)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                              Size     First Load JS
+┌ ○ /                                    3.08 kB        96.2 kB
+├ ○ /_not-found                          148 B          87.9 kB
+├ ○ /about                               5.45 kB         166 kB
+├ ○ /affiliation                         4.22 kB         131 kB
+├ ƒ /api/admin/metrics                   0 B                0 B
+├ ƒ /api/advocate/overview               0 B                0 B
+├ ƒ /api/auth/[...nextauth]              0 B                0 B
+├ ƒ /api/auth/register                   0 B                0 B
+├ ƒ /api/client/overview                 0 B                0 B
+├ ƒ /api/student/overview                0 B                0 B
+├ ○ /api/test-db                         0 B                0 B
+├ ○ /careers                             4.96 kB         157 kB
+├ ○ /contact                             357 B           123 kB
+├ ƒ /dashboard                           148 B          87.9 kB
+├ ƒ /dashboard/admin                     16.7 kB         315 kB
+├ ○ /dashboard/admin/logs                1.8 kB          123 kB
+├ ƒ /dashboard/admin/settings            6.03 kB         250 kB
+├ ○ /dashboard/admin/users               3.58 kB         163 kB
+├ ○ /dashboard/admin/verifications       3.73 kB         132 kB
+├ ○ /dashboard/advocate                  3.98 kB         141 kB
+├ ○ /dashboard/advocate/cases            7.51 kB         167 kB
+├ ○ /dashboard/advocate/clients          3.69 kB         132 kB
+├ ○ /dashboard/advocate/hearings         3.61 kB         132 kB
+├ ○ /dashboard/advocate/invoices         3.41 kB         132 kB
+├ ○ /dashboard/advocate/settings         368 B           133 kB
+├ ○ /dashboard/client                    2.46 kB         133 kB
+├ ○ /dashboard/client/cases              3.71 kB         132 kB
+├ ○ /dashboard/client/documents          4.38 kB         132 kB
+├ ○ /dashboard/client/find-lawyer        4.54 kB         133 kB
+├ ○ /dashboard/client/payments           1.82 kB        89.6 kB
+├ ○ /dashboard/client/settings           372 B           133 kB
+├ ƒ /dashboard/student                   4.42 kB         146 kB
+├ ○ /dashboard/student/applications      3.97 kB         132 kB
+├ ○ /dashboard/student/cause-list        4.15 kB         132 kB
+├ ○ /dashboard/student/internships       4.32 kB         132 kB
+├ ○ /dashboard/student/mentorship        3.9 kB          132 kB
+├ ○ /dashboard/student/settings          364 B           133 kB
+├ ○ /demo/contact                        2.71 kB         102 kB
+├ ○ /hero                                5.61 kB         139 kB
+├ ○ /login                               3.71 kB         151 kB
+├ ○ /services                            9.4 kB          179 kB
+└ ○ /signup                              5.27 kB         148 kB
++ First Load JS shared by all            87.8 kB
+  ├ chunks/2117-f4bd83102f4d7579.js      31.8 kB
+  ├ chunks/fd9d1056-efbb5f4a710e7b0a.js  53.6 kB
+  └ other shared chunks (total)          2.33 kB
+
+
+ƒ Middleware                             78.5 kB
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

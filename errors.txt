@@ -1,0 +1,4 @@
+app/actions/student.ts(26,13): error TS2322: Type '{ studentId: string | undefined; postingId: string; status: string; }' is not assignable to type '(Without<InternshipApplicationCreateInput, InternshipApplicationUncheckedCreateInput> & InternshipApplicationUncheckedCreateInput) | (Without<...> & InternshipApplicationCreateInput)'.
+  Types of property 'studentId' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
